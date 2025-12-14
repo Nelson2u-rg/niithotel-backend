@@ -1,0 +1,26 @@
+# Database credentials (if moved to separate config file)
+# config.local.php
+
+# PHP session files
+sessions/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
